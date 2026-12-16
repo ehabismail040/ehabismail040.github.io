@@ -9,10 +9,12 @@ You can also open `index.html` directly.
 
 ## Content
 
-- `index.html`: biography, contact details and all 43 artwork entries.
+- `index.html`: biography, contact details and all 70 artwork entries.
 - `styles.css`: responsive layout, colour and typography.
 - `script.js`: category filters, progressive gallery expansion and accessible artwork dialog.
-- `gallery/`: original artwork and résumé, preserved unchanged.
+- `gallery/`: original artwork and résumé image, preserved unchanged.
+- `Ehab-Ahmed-CV.pdf`: downloadable CV.
+- `assets/media/`: images and videos moved out of the HTML pages.
 - `assets/`: optimized WebP previews, self-hosted fonts and favicon.
 
 Filters and artwork links work without JavaScript: all pieces are shown and links open the original images. With JavaScript, the initial selection shows 12 pieces; filters update the URL, and the viewer supports Escape and left/right arrow keys.
